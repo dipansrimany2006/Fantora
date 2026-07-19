@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "managerduel",
-    "slug": "managerduel",
+    "name": "Fantora",
+    "slug": "fantora",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "fantora",
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +20,11 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
